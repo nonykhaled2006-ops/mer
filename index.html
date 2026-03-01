@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Temo 🎂</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(to bottom,#1a1a2e,#16213e);
+font-family:'Segoe UI', sans-serif;
+text-align:center;
+overflow:hidden;
+color:white;
+transition:1.5s;
+}
+
+/* النجوم */
+.stars{
+position:absolute;
+width:100%;
+height:100%;
+background:url('https://www.transparenttextures.com/patterns/stardust.png');
+animation:moveStars 60s linear infinite;
+z-index:0;
+opacity:0.7;
+}
+
+@keyframes moveStars{
+from{background-position:0 0;}
+to{background-position:10000px 5000px;}
+}
+
+.card{
+position:relative;
+background:rgba(0,0,0,0.7);
+padding:30px;
+border-radius:25px;
+width:350px;
+box-shadow:0 0 25px rgba(255,255,255,0.2);
+z-index:1;
+}
+
+h1{
+color:#ffd369;
+margin-bottom:5px;
+}
+
+.date{
+color:#ff9f1c;
+margin-bottom:15px;
+}
+
+input{
+width:100%;
+padding:12px;
+border-radius:15px;
+border:none;
+margin:15px 0;
+background:#fff;
+font-size:15px;
+}
+
+button{
+width:100%;
+padding:12px;
+border:none;
+border-radius:15px;
+background:#ff9f1c;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#ffbf69;
+}
+
+#content{
+display:none;
+opacity:0;
+margin-top:20px;
+font-size:17px;
+line-height:1.7;
+transition:1s;
+}
+
+/* الشموع */
+.candles{
+margin-top:15px;
+display:flex;
+justify-content:center;
+gap:15px;
+}
+
+.candle{
+width:10px;
+height:40px;
+background:#ff6b6b;
+position:relative;
+border-radius:3px;
+}
+
+.flame{
+width:10px;
+height:15px;
+background:gold;
+position:absolute;
+top:-15px;
+left:0;
+border-radius:50%;
+animation:flicker 0.3s infinite alternate;
+}
+
+@keyframes flicker{
+from{transform:scale(1);}
+to{transform:scale(1.2);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="card">
+
+<h1>Temo 🎉</h1>
+<div class="date">2 / 3 🎂</div>
+
+<h3>Enter Password 💌</h3>
+
+<input type="password" id="pass" placeholder="كلمة السر">
+
+<button onclick="checkPass()">Open 🎁</button>
+
+<div id="content">
+<p>
+تيمو 💖<br>
+طمطم🙊
+طماطم❤️
+حبيبي وعمري وقلبي💕
+حبيت اعمل ليك حاجة مختلفة ووميزة عشان انت مش معايا بس بس السنة الجاية احتفل بيك جامد جدا يعني😂💜
+كل سنة وانت طيب وبخير وسعيد ومحقق كل حاجة بتحلم بيه ياحبيبي وربنا يبارك فيك ويبعد عنك اي حاجة وحشة لو اقدر اشيل عنك اي حاجة تتعبك او تتضايق كنت عملت والله خلاص اخدت حته من قلبي هو اينعم انت بترخم رخامة جامدة بتحسسني بيها اني تقيله او بكون رخم عليك بعيد عن ان هتقول نفسي اخد خيالاتك دي بس انت بجد ببتبارد في طرق كتير انا عندي طريقة حب مختلفة عنك شويتين تلاته اربعه واللي انت بتعمله بتشوفه حب ياعم ده مش حب دي رخامة بطلها شوية🌚
+فكك من اي حاجة دلوقت حولت اعمل ليك حاجة بسيطة اتمني تعجبك وانت مش معايا بس وعد مني عيد ميلادك الجاي بس بطل رخامة هيبقي عظمة وكل ايامنا سوا يارب قاعدة افكر اعمل اي في عيد ميلادك اكتر من شهر بفكر في اي حاجة صورنا ملناش صور مع بعض قولت دي حاجة اكيد هتفرحك اصل انا بفرح بالحاجات دي قوي اتمني متقفلنيش يافان
+قلب وبسبوسة مروة ياناس كل سنة وانت عمري وحبيبي الأول والاخير يارب😍❤️
+kol sana we enta teb ya tamatim 💖🌎🖇️
+
+Happy Birthday يا تيمو 🎊
+</p>
+
+<div class="candles">
+<div class="candle"><div class="flame"></div></div>
+<div class="candle"><div class="flame"></div></div>
+<div class="candle"><div class="flame"></div></div>
+</div>
+
+</div>
+
+<div id="music"></div>
+
+</div>
+
+<script>
+function checkPass(){
+var password=document.getElementById("pass").value;
+if(password==="تيمو"){
+document.getElementById("content").style.display="block";
+setTimeout(()=>{
+document.getElementById("content").style.opacity="1";
+},100);
+
+document.getElementById("music").innerHTML=`
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/UlkAoUkLCrA?autoplay=1"
+frameborder="0" allow="autoplay"></iframe>
+`;
+}else{
+alert("كلمة السر غلط 💔");
+}
+}
+</script>
+
+</body>
+</html>
